@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "AirlineApp",
+    "slug": "airlineapp",
+    "version": "1.0.0",
+    "scheme": "airlineapp",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}

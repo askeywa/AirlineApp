@@ -1,0 +1,26 @@
+{
+  "name": "airlineapp-expo",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-entry.js",
+  "scripts": {
+    "start": "expo start"
+  },
+  "dependencies": {
+    "expo": "^53.0.20",
+    "expo-constants": "~17.1.7",
+    "expo-status-bar": "~2.2.3",
+    "react": "19.0.0",
+    "react-native": "0.79.5"
+  },
+  "devDependencies": {
+    "@types/react": "~19.0.10",
+    "typescript": "~5.8.3"
+  },
+  "overrides": {
+    "@expo/config-plugins": "~10.1.1",
+    "metro": "^0.82.0",
+    "metro-config": "^0.82.0",
+    "metro-resolver": "^0.82.0"
+  }
+}
